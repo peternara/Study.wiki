@@ -10,6 +10,7 @@ Cuda compilation tools, release 7.5, V7.5.17
 
 * Centos version
   *  lsb_release -a
+
 LSB Version:    :base-4.0-amd64:base-4.0-noarch:core-4.0-amd64:core-4.0-noarch
 Distributor ID: CentOS
 Description:    CentOS release 6.8 (Final)
